@@ -1,15 +1,16 @@
 class Solution {
     public String reversePrefix(String s, int k) {
         char[] arr=s.toCharArray();
-        int left=0;
-        int right=k-1;
-        while(left<right){
-            char temp=arr[left];
-            arr[left]=arr[right];
-            arr[right]=temp;
-            right--;
-            left++;
+        int i=0;
+        int j=k-1;
+        while(i<j){
+            char temp=arr[i];
+            arr[i]=arr[j];
+            arr[j]=temp;
+            i++;
+            j--;
         }
         return new String(arr);
+        
     }
 }
